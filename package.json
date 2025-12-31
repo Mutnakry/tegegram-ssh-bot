@@ -1,0 +1,29 @@
+{
+  "name": "telegram-ssh-bot",
+  "version": "1.0.0",
+  "description": "Telegram bot for SSH server management",
+  "main": "src/app.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "node --watch src/app.js"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "ssh",
+    "server",
+    "management"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "node-telegram-bot-api": "^0.66.0",
+    "ssh2": "^1.15.0",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
+
